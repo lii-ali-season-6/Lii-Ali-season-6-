@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LII ALI - Season 6</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080d19;color:white;
+ font-family:Arial,sans-serif;padding:20px;
+}
+.container{max-width:500px;margin:auto}
+header{text-align:center;padding:25px 10px}
+.logo{font-size:48px}
+h1{color:#f5c542;margin:10px 0}
+.sub{color:#aaa}
+.card{
+ background:#141d30;padding:20px;
+ border-radius:16px;margin:18px 0;
+ border:1px solid #293650;
+}
+.count{text-align:center;font-size:38px;color:#f5c542}
+input{
+ width:100%;padding:15px;margin:9px 0;
+ border-radius:9px;border:1px solid #40506c;
+ background:#080d19;color:white;font-size:16px;
+}
+button{
+ width:100%;padding:15px;border:0;
+ border-radius:9px;background:#e6b832;
+ font-size:17px;font-weight:bold;
+}
+.players{color:#ddd;line-height:2}
+footer{text-align:center;color:#888;padding:25px}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="logo">🏆⚽</div>
+<h1>LII ALI OFFICIAL</h1>
+<h2>eFOOTBALL SEASON 6</h2>
+<p class="sub">32 PLAYERS • ONE CHAMPION • ONE TROPHY</p>
+</header>
+
+<div class="card">
+<h3 style="text-align:center">REGISTRATION STATUS</h3>
+<div class="count">32</div>
+<p style="text-align:center">TOTAL PLAYER SLOTS</p>
+</div>
+
+<div class="card">
+<h2>PLAYER REGISTRATION</h2>
+<form id="register">
+<input id="name" placeholder="Player Name" required>
+<input id="team" placeholder="Team Name" required>
+<input id="whatsapp" type="tel" placeholder="WhatsApp Number" required>
+<button type="submit">REGISTER NOW</button>
+</form>
+<p id="message"></p>
+</div>
+
+<div class="card">
+<h3>TOURNAMENT INFORMATION</h3>
+<p>🏆 Tournament: eFootball Season 6</p>
+<p>👥 Players: 32</p>
+<p>👑 Organizer: Lii Ali</p>
+<p>📋 Registration: Open</p>
+</div>
+
+<footer>
+LII ALI OFFICIAL © 2026
+</footer>
+</div>
+<script>
+document.getElementById("register").addEventListener("submit",function(e){
+ e.preventDefault();
+ document.getElementById("message").textContent=
+ "Registration page is ready. Online registration database is not connected yet.";
+});
+</script>
+</body>
+</html>
